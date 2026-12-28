@@ -1,0 +1,28 @@
+{
+  "name": "course-app-template",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "predev": "node scripts/prepare.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node scripts/check-labs.mjs",
+    "start": "next start",
+    "prebuild": "node scripts/prepare.mjs",
+    "build:college": "node scripts/build-college.mjs",
+    "preview:college": "node scripts/preview-college.mjs",
+    "check": "node scripts/prepare.mjs && tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
