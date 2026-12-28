@@ -57,3 +57,4 @@ The free plan is for personal, non-commercial use, so check with your college be
 - The lab software in `public/labs` is free and open source. Keep `public/labs/LICENSES.txt` with it.
 - Read-aloud and voice commands use the browser's own speech tools. Voice commands need Chrome, Edge or Safari.
 - Pictures in `public/pics` are Microsoft Fluent Emoji (MIT License, see `public/pics/LICENSE.txt`).
+- The template is free to use and change under the MIT License (see `LICENSE`). The lab software and pictures keep their own licenses, listed above.
